@@ -1,0 +1,14 @@
+{
+  "Dr.": "NAME_TITLE",
+  "Gertraude T\u00f6rner": "NAME_PATIENT",
+  "30.11.1992": "DATE",
+  "Obercrossen 8": "LOCATION_STREET",
+  "01855": "LOCATION_ZIP",
+  "Herzhorn": "LOCATION_CITY",
+  "02.06.2019": "DATE",
+  "06.06.2019": "DATE",
+  "03.06.2019": "DATE",
+  "Didier": "NAME_PATIENT",
+  "Dr.a med. univ.": "NAME_TITLE",
+  "Anny Kerschbaumer": "NAME_DOCTOR"
+}

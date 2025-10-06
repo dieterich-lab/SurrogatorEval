@@ -1,0 +1,20 @@
+{
+  "Dr.": "NAME_TITLE",
+  "Abl": "NAME_DOCTOR",
+  "Benno Bertz": "NAME_PATIENT",
+  "30.11.1999": "DATE",
+  "75399": "LOCATION_ZIP",
+  "Unterreichenbach": "LOCATION_CITY",
+  "28.02.2024": "DATE",
+  "03.03.2024": "DATE",
+  "Hans": "NAME_DOCTOR",
+  "02.11.2019": "DATE",
+  "27.12.2019": "DATE",
+  "2023": "DATE",
+  "Dezember2016": "DATE",
+  "Hettingen": "LOCATION_CITY",
+  "Bertz": "NAME_PATIENT",
+  "04.03.2014": "DATE",
+  "Dr. med.": "NAME_TITLE",
+  "Karsten Fran\u00e7ois Tisch": "NAME_DOCTOR"
+}

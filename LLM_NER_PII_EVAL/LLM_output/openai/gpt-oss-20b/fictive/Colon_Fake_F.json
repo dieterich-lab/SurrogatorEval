@@ -1,0 +1,15 @@
+{
+    "Köver John": "NAME_PATIENT",
+    "13.7.1980": "DATE_BIRTH",
+    "23.12.2029": "DATE",
+    "8.12.2029": "DATE",
+    "23.12.1929": "DATE",
+    "20.1.2030": "DATE",
+    "Nogent": "LOCATION_CITY",
+    "Klinische Abteilung für Onkologie": "LOCATION_HOSPITAL",
+    "719680343": "ID",
+    "Eugen Margraf": "NAME_DOCTOR",
+    "Jutta Schulze-Steinen": "NAME_DOCTOR",
+    "PD Dr.": "NAME_TITLE",
+    "OÄ Dr.": "NAME_TITLE"
+}

@@ -1,0 +1,11 @@
+{
+  "Willi Humbert": "NAME_PATIENT",
+  "17.02.1974": "DATE_BIRTH",
+  "07.08.2022": "DATE",
+  "Vreni Wiesmayer": "NAME_DOCTOR",
+  "MD Msc": "NAME_TITLE",
+  "Annegret Zscharnack": "NAME_DOCTOR",
+  "Dr.med.": "NAME_TITLE",
+  "Thierry Rooth": "NAME_DOCTOR",
+  "Prof. Dr.Dr.": "NAME_TITLE"
+}

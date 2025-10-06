@@ -1,0 +1,18 @@
+{
+  "Universit\u00e4tsklinikum Jena": "LOCATION_HOSPITAL",
+  "Prof.Dr. med.": "NAME_TITLE",
+  "John Mitteregger": "NAME_DOCTOR",
+  "48739": "LOCATION_ZIP",
+  "Legden": "LOCATION_CITY",
+  "Droste-H\u00fclshoff-Stra\u00dfe 94": "LOCATION_STREET",
+  "015987588670": "CONTACT_PHONE",
+  "015924159206": "CONTACT_FAX",
+  "Dina Twickler": "NAME_PATIENT",
+  "Kreuzweg": "LOCATION_STREET",
+  "Prof. Dr. med.": "NAME_TITLE",
+  "Raphael Zweer Pillgramm": "NAME_DOCTOR",
+  "07.11.2021": "DATE",
+  "beneVital Gesundheitspark": "LOCATION_HOSPITAL",
+  "28.09.2021": "DATE",
+  "Hubert Northoff": "NAME_DOCTOR"
+}

@@ -1,0 +1,13 @@
+{
+  "Gretchen Rosskopf": "NAME_PATIENT",
+  "19.12.1932": "DATE_BIRTH",
+  "22.5.2014": "DATE",
+  "20.6.2014": "DATE",
+  "MEDIAN Zentrum für Verhaltensmedizin": "LOCATION_HOSPITAL",
+  "Frau Mehler": "NAME_RELATIVE",
+  "82": "AGE",
+  "Dr. med.": "NAME_TITLE",
+  "Susi Dörrenbächer": "NAME_DOCTOR",
+  "OÄ": "NAME_TITLE",
+  "Walburga Gambihler": "NAME_DOCTOR"
+}

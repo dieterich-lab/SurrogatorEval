@@ -1,0 +1,13 @@
+{
+  "Zita Follmer": "NAME_PATIENT",
+  "28.10.1982": "DATE_BIRTH",
+  "Turracher Straße 48": "LOCATION_STREET",
+  "8820": "LOCATION_ZIP",
+  "Murau": "LOCATION_CITY",
+  "05.08.2023": "DATE",
+  "08.08.2023": "DATE",
+  "03.06.2023": "DATE",
+  "02.08.2023": "DATE",
+  "Dr.": "NAME_TITLE",
+  "Mengele": "NAME_DOCTOR"
+}

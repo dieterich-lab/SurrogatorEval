@@ -1,0 +1,9 @@
+{
+    "Jann Groesdonk": "NAME_PATIENT",
+    "10.2.1961": "DATE_BIRTH",
+    "23744": "LOCATION_ZIP",
+    "Schönwalde am Bungsberg": "LOCATION_CITY",
+    "2027-08-02": "DATE",
+    "Wittemer": "NAME_DOCTOR",
+    "MD PhD": "NAME_TITLE"
+}

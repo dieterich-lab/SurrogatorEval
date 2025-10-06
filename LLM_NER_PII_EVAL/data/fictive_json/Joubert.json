@@ -1,0 +1,16 @@
+{
+  "Univ. Prof. Dr. mult.": "NAME_TITLE",
+  "Hermann Kr\u00fcgele": "NAME_DOCTOR",
+  "84439": "LOCATION_ZIP",
+  "Steinkirchen": "LOCATION_CITY",
+  "\u00c4u\u00dfere G\u00fcnzburger Stra\u00dfe 6": "LOCATION_STREET",
+  "015616099382": "CONTACT_PHONE",
+  "015698151423": "CONTACT_FAX",
+  "Dr.": "NAME_TITLE",
+  "Eduard Gaisner": "NAME_PATIENT",
+  "Ringstra\u00dfe 78": "LOCATION_STREET",
+  "10.03.1973": "DATE",
+  "15.07.2026": "DATE",
+  "V-012195586": "ID",
+  "BfbA": "LOCATION_ORGANIZATION"
+}

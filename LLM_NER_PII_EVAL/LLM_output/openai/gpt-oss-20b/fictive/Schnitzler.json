@@ -1,0 +1,15 @@
+{
+  "Joël Süßmann": "NAME_PATIENT",
+  "10.2.1959": "DATE_BIRTH",
+  "73575": "LOCATION_ZIP",
+  "Leinzell": "LOCATION_CITY",
+  "Götzenacker 62": "LOCATION_STREET",
+  "2023.05.03": "DATE",
+  "13243700": "ID",
+  "15850875": "ID",
+  "90828073": "ID",
+  "4371": "ID",
+  "Universitätsklinikum des Saarlandes": "LOCATION_HOSPITAL",
+  "Dr.": "NAME_TITLE",
+  "Niederbäumer": "NAME_DOCTOR"
+}

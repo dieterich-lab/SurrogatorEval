@@ -1,0 +1,23 @@
+{
+  "Diakonissenkrankenhaus Augsburg": "LOCATION_HOSPITAL",
+  "34497": "LOCATION_ZIP",
+  "Berlin": "LOCATION_CITY",
+  "Dr. med.": "NAME_TITLE",
+  "Fridolin Voiges": "NAME_DOCTOR",
+  "Erlheimer Weg 39": "LOCATION_STREET",
+  "13409": "LOCATION_ZIP",
+  "Lelbach": "LOCATION_CITY",
+  "29.06.2032": "DATE",
+  "Voiges": "NAME_DOCTOR",
+  "Joseph Niland": "NAME_PATIENT",
+  "30.03.1968": "DATE",
+  "Auf den Br\u00fcchen 3": "LOCATION_STREET",
+  "27.08.2032": "DATE",
+  "29.08.2032": "DATE",
+  "Oktober2012": "DATE",
+  "Prof. Dr.": "NAME_TITLE",
+  "Beat Pfistermeister": "NAME_DOCTOR",
+  "Prof.": "NAME_TITLE",
+  "\u00c4gidius Strukamp": "NAME_DOCTOR",
+  "Dominik T\u00f6nsfeuerborn": "NAME_DOCTOR"
+}

@@ -1,0 +1,20 @@
+{
+  "S\u00e4chsisches Krankenhaus Rodewisch, Zentrum f\u00fcr Psychiatrie, Psychotherapie, Psychosomatik und Neurologie": "LOCATION_HOSPITAL",
+  "o.Univ. Prof. Dr.": "NAME_TITLE",
+  "Mathias Weyland": "NAME_DOCTOR",
+  "25788": "LOCATION_ZIP",
+  "Balatonszabadi": "LOCATION_CITY",
+  "Am Knick 71": "LOCATION_STREET",
+  "+4317514": "CONTACT_PHONE",
+  "+431751324124157": "CONTACT_FAX",
+  "Dr.": "NAME_TITLE",
+  "Helmut Unterste-Bahrenberg": "NAME_DOCTOR",
+  "Beate Klever": "NAME_PATIENT",
+  "Kuhweidenweg 60": "LOCATION_STREET",
+  "25887": "LOCATION_ZIP",
+  "Winnert": "LOCATION_CITY",
+  "07.01.2000": "DATE",
+  "577463706": "ID",
+  "4330445294": "ID",
+  "05.02.2039": "DATE"
+}

@@ -1,0 +1,14 @@
+{
+  "Nathalie Wieseler": "NAME_PATIENT",
+  "Wilhelmine Pargmann": "NAME_DOCTOR",
+  "Prof.": "NAME_TITLE",
+  "Martin": "NAME_DOCTOR",
+  "Marco": "NAME_DOCTOR",
+  "Jakob": "NAME_DOCTOR",
+  "Gernot": "NAME_DOCTOR",
+  "Laurent": "NAME_DOCTOR",
+  "9.2.1964": "DATE_BIRTH",
+  "07.4.2020": "DATE",
+  "16.4.2020": "DATE",
+  "2002": "DATE"
+}

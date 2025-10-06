@@ -1,0 +1,23 @@
+{
+  "Eugen Pannekoek": "NAME_PATIENT",
+  "28.2.2008": "DATE",
+  "Zwern": "NAME_DOCTOR",
+  "01.04.04": "DATE",
+  "15.06.04": "DATE",
+  "September2027": "DATE",
+  "Universit\u00e4tsklinikum Leipzig": "LOCATION_HOSPITAL",
+  "Bad Langensalza": "LOCATION_CITY",
+  "September03": "DATE",
+  "\u00c4rztehaus lutterMed": "LOCATION_HOSPITAL",
+  "Dezember04": "DATE",
+  "ber\u00fchrungsmoment": "LOCATION_HOSPITAL",
+  "2027": "DATE",
+  "Pannekoek": "NAME_PATIENT",
+  "Gerhard": "NAME_PATIENT",
+  "Grobengereuth": "LOCATION_CITY",
+  "Oktober05": "DATE",
+  "14.06.04": "DATE",
+  "Bergeman": "NAME_EXT",
+  "Dr.": "NAME_TITLE",
+  "Yorck Pannekoek": "NAME_DOCTOR"
+}

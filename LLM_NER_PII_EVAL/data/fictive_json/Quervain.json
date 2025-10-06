@@ -1,0 +1,13 @@
+{
+  "Inga Siefarth": "NAME_DOCTOR",
+  "ZAR Friedrichshafen - Zentrum f\u00fcr ambulante Rehabilitation": "LOCATION_HOSPITAL",
+  "Dr. med.": "NAME_TITLE",
+  "Steffen Schweingruber": "NAME_DOCTOR",
+  "Bachnerweg 23": "LOCATION_STREET",
+  "72348": "LOCATION_ZIP",
+  "Zwettl an der Rodl": "LOCATION_CITY",
+  "Dominik Woerndel": "NAME_PATIENT",
+  "28.07.1983": "DATE",
+  "21.01.2025": "DATE",
+  "Rosenfeld": "LOCATION_CITY"
+}

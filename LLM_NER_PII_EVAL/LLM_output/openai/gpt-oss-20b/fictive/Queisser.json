@@ -1,0 +1,11 @@
+{
+  "Bernhard Frühe": "NAME_PATIENT",
+  "28.1.1961": "DATE_BIRTH",
+  "Teamstraße 88": "LOCATION_STREET",
+  "35102": "LOCATION_ZIP",
+  "Lohra": "LOCATION_CITY",
+  "02.03.2019": "DATE",
+  "49": "AGE",
+  "Prof. Dr.Dr. med.": "NAME_TITLE",
+  "Hartmut Verdaasdonk": "NAME_DOCTOR"
+}

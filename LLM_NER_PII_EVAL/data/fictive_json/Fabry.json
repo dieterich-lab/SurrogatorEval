@@ -1,0 +1,20 @@
+{
+  "Dr. med.": "NAME_TITLE",
+  "Jean Hackl": "NAME_DOCTOR",
+  "Kirchbauerschaft 32": "LOCATION_STREET",
+  "48356": "LOCATION_ZIP",
+  "Nordwalde": "LOCATION_CITY",
+  "Hackl": "NAME_DOCTOR",
+  "Anton Gesell": "NAME_PATIENT",
+  "29.01.1974": "DATE",
+  "Westenfeld 38": "LOCATION_STREET",
+  "10.09.2029": "DATE",
+  "19.09.2029": "DATE",
+  "07.2025": "DATE",
+  "Gesell": "NAME_PATIENT",
+  "11.09.2029": "DATE",
+  "15.09.2029": "DATE",
+  "Prof.": "NAME_TITLE",
+  "Zenzi Hakenschmidt": "NAME_DOCTOR",
+  "Patrizia Korves": "NAME_DOCTOR"
+}

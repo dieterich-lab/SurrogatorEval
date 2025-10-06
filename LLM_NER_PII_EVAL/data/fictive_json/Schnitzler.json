@@ -1,0 +1,19 @@
+{
+  "Jo\u00ebl S\u00fc\u00dfmann": "NAME_PATIENT",
+  "10.2.1959": "DATE",
+  "73575": "LOCATION_ZIP",
+  "Leinzell": "LOCATION_CITY",
+  "G\u00f6tzenacker 62": "LOCATION_STREET",
+  "2023.05.03": "DATE_BIRTH",
+  "S\u00fc\u00dfmann": "NAME_PATIENT",
+  "2018": "DATE",
+  "26.4.2023": "DATE",
+  "13243700": "ID",
+  "15850875": "ID",
+  "90828073": "ID",
+  "9.05.2023": "DATE",
+  "4371": "ID",
+  "Universit\u00e4tsklinikum des Saarlandes": "LOCATION_HOSPITAL",
+  "Dr. med. univers.": "NAME_TITLE",
+  "Ihno Niederb\u00e4umer": "NAME_DOCTOR"
+}

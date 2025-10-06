@@ -1,0 +1,21 @@
+{
+  "Nogent": "LOCATION_CITY",
+  "23.12.2029": "DATE",
+  "K\u00f6ver John": "NAME_PATIENT",
+  "719680343": "ID",
+  "13.7.1980": "DATE",
+  "8.12.2029": "DATE",
+  "23.12.1929": "DATE",
+  "04/29": "DATE",
+  "05/29": "DATE",
+  "1995": "DATE",
+  "04.2029": "DATE",
+  "30.4.2029": "DATE",
+  "06/29": "DATE",
+  "45": "AGE",
+  "10.8.2033": "DATE",
+  "20.1.2030": "DATE",
+  "Dr.": "NAME_TITLE",
+  "Eugen Margraf": "NAME_DOCTOR",
+  "Jutta Schulze-Steinen": "NAME_DOCTOR"
+}

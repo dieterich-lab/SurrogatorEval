@@ -1,0 +1,17 @@
+{
+  "Zeda Schlotter": "NAME_PATIENT",
+  "18.01.1979": "DATE_BIRTH",
+  "Schiffshebewerk 34": "LOCATION_STREET",
+  "39291": "LOCATION_ZIP",
+  "M\u00f6ser": "LOCATION_CITY",
+  "28.": "DATE",
+  "30.04.2028": "DATE",
+  "Schlotter": "NAME_PATIENT",
+  "Prof.": "NAME_TITLE",
+  "Theodor": "NAME_DOCTOR",
+  "24.05.05": "DATE",
+  "21.04.08": "DATE",
+  "24.04.08": "DATE",
+  "PD Dr. med.": "NAME_TITLE",
+  "Ibo Kendziora": "NAME_DOCTOR"
+}
