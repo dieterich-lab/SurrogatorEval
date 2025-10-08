@@ -4,6 +4,13 @@ This repository evaluates two approaches using Large Language Models (LLMs) to a
 
 The evaluation focuses on doctoral letters containing Personally Identifiable Information (PII) health data, demonstrating that surrogates maintain utility while providing robust privacy protection.
 
+## Used Data
+
+Both projects uses GraSCCo text corpus and their derivates from
+
+* Lohr, C. (2025). Data Preparation for GraSCCo's De-Idendification (Version v1). Zenodo.
+[https://doi.org/10.5281/zenodo.17151715](https://doi.org/10.5281/zenodo.17151715)
+
 ## Projects
 
 ### 1. LLM_NER_PII_EVAL
